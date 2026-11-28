@@ -276,6 +276,12 @@
       "date": "2026-11-27",
       "kind": "patch",
       "notes": "Bug fixes and performance improvements."
+    },
+    {
+      "version": "5.3.11",
+      "date": "2026-11-28",
+      "kind": "patch",
+      "notes": "Bug fixes and performance improvements."
     }
   ]
 }
