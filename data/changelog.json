@@ -295,6 +295,12 @@
       "kind": "major",
       "notes": "Bug fixes and performance improvements.",
       "launchWeek": "launch-week/v6/"
+    },
+    {
+      "version": "6.0.1",
+      "date": "2026-12-02",
+      "kind": "patch",
+      "notes": "Bug fixes and performance improvements."
     }
   ]
 }
