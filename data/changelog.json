@@ -367,6 +367,12 @@
       "date": "2026-12-14",
       "kind": "minor",
       "notes": "Bug fixes and performance improvements."
+    },
+    {
+      "version": "6.1.1",
+      "date": "2026-12-15",
+      "kind": "patch",
+      "notes": "Bug fixes and performance improvements."
     }
   ]
 }
