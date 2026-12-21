@@ -403,6 +403,12 @@
       "date": "2026-12-20",
       "kind": "patch",
       "notes": "Bug fixes and performance improvements."
+    },
+    {
+      "version": "6.2.0",
+      "date": "2026-12-21",
+      "kind": "minor",
+      "notes": "Bug fixes and performance improvements."
     }
   ]
 }
