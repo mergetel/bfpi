@@ -415,6 +415,12 @@
       "date": "2026-12-22",
       "kind": "patch",
       "notes": "Bug fixes and performance improvements."
+    },
+    {
+      "version": "6.2.2",
+      "date": "2026-12-23",
+      "kind": "patch",
+      "notes": "Bug fixes and performance improvements."
     }
   ]
 }
